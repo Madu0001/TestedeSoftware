@@ -1,0 +1,23 @@
+{
+  "name": "testedesoftware",
+  "version": "1.0.0",
+  "main": "testeDashboard.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Madu0001/TestedeSoftware.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Madu0001/TestedeSoftware/issues"
+  },
+  "homepage": "https://github.com/Madu0001/TestedeSoftware#readme",
+  "description": "",
+  "dependencies": {
+    "selenium-webdriver": "^4.41.0"
+  }
+}
